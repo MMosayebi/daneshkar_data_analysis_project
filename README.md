@@ -108,7 +108,7 @@ Each member independently analyzed a selected set of questions. Their individual
 |---
 | **Mohammad Mosayebi**
 | **Hossein Sarabi**
-| **Amirali Zeygham Poor**
+| **Amirali Zeigham pour**
 
 ## 🚀 Getting Started
 
